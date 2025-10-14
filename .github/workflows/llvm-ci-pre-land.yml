@@ -53,7 +53,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2.4.0
       - uses: ./.github/actions/build-setup
-      - uses: Swatinem/rust-cache@c5ed9ba6b7e1bb8aff90d43acd2f0af4990fa57c
+      - uses: Swatinem/rust-cache@94162284cf9c7d6640f58b132f82f114d78d8ab0
       - id: acquire-solana-tools
         uses: ./.github/actions/acquire-solana-tools
         with:
@@ -74,7 +74,7 @@ jobs:
     steps:
       - uses: actions/checkout@v2.4.0
       - uses: ./.github/actions/build-setup
-      - uses: Swatinem/rust-cache@c5ed9ba6b7e1bb8aff90d43acd2f0af4990fa57c
+      - uses: Swatinem/rust-cache@94162284cf9c7d6640f58b132f82f114d78d8ab0
       - name: Set Swap Space
         uses: pierotofy/set-swap-space@master
         with:
